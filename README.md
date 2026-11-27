@@ -1,16 +1,16 @@
-## Hi there 👋
+# Hi, I'm Bhavesh Kumar 👋
 
-<!--
-**bhaveshkumar18ajssp-droid/bhaveshkumar18ajssp-droid** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+B.Tech CSE student at Kr Mangalam University, Gurugram 🎓
 
-Here are some ideas to get you started:
+## 🚀 About Me
+- 🎓 Studying Computer Science at Kr Mangalam University (graduating 2030)
+- 🌱 Learning Git, Linux and building projects
+- 📍 Based in Gurugram, Haryana
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🛠️ Skills
+**Languages:** Python, Java, JavaScript, HTML, CSS
+**Tools:** Git, GitHub, Linux
+
+## 📫 Connect With Me
+- LinkedIn: https://www.linkedin.com/in/bhavesh-kumar-88a474397/
+- Email: bhaveshkumar18a.jssp@gmail.com
